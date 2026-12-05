@@ -1,0 +1,19 @@
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
+# PHP/runtime files
+*.log
+.phpunit.result.cache
+
+# Uploaded content at project root
+/uploads/*.jpg
+/uploads/*.jpeg
+/uploads/*.png
+/uploads/*.webp
+/uploads/*.gif

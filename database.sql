@@ -8,9 +8,8 @@ CREATE TABLE IF NOT EXISTS `admin` (
   `password` VARCHAR(255) NOT NULL
 ) ENGINE=InnoDB;
 
--- Insérer un admin par défaut (user: admin, pass: admin123)
-INSERT INTO `admin` (`username`, `password`) VALUES
-('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi');
+-- Créez l’administrateur depuis l’application ou avec un hash PHP sécurisé.
+-- Exemple pour générer un hash : password_hash('VotreMotDePasseFort', PASSWORD_DEFAULT)
 
 -- Table Portfolio (Réalisations)
 CREATE TABLE IF NOT EXISTS `portfolio` (
